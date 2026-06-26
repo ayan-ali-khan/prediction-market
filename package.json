@@ -1,5 +1,5 @@
 {
-  "name": "dream11",
+  "name": "prediction-market",
   "private": true,
   "scripts": {
     "build": "turbo run build",
